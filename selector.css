@@ -1,0 +1,237 @@
+
+:root {
+    --background: #080d17;
+    --text: #edf2fa;
+    --muted: #9aa8bb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at 50% 35%, #152c4b 0%, transparent 55%),
+        linear-gradient(135deg, #080d17, #101827);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+.background-decoration {
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    border: 1px solid rgba(85,166,255,0.08);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow:
+        0 0 0 70px rgba(85,166,255,0.02),
+        0 0 0 140px rgba(85,166,255,0.015);
+    pointer-events: none;
+}
+
+.selector-container {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    padding: 70px 25px;
+    position: relative;
+    z-index: 1;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.eyebrow {
+    color: #65b2ff;
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.intro h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(45px, 8vw, 65px);
+    letter-spacing: -3px;
+    margin: 15px 0;
+}
+
+.intro h1 span {
+    color: #55a6ff;
+}
+
+.intro h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    color: var(--muted);
+    font-size: 14px;
+    max-width: 420px;
+    margin: auto;
+}
+
+.location {
+    margin-top: 20px;
+    font-size: 9px;
+    color: #6683a7;
+    letter-spacing: 2px;
+}
+
+.style-selector h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #dce8f8;
+}
+
+.style-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.style-button {
+    min-height: 75px;
+    padding: 13px 20px;
+    display: grid;
+    grid-template-columns: 35px 1fr 1.5fr 25px;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: white;
+    background: rgba(255,255,255,0.035);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 7px;
+    transition: 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.style-button::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 3px;
+    background: var(--theme-color);
+    transition: 0.3s;
+}
+
+.style-button:hover {
+    transform: translateX(7px);
+    background: var(--theme-background);
+    border-color: var(--theme-color);
+    box-shadow: 0 5px 25px var(--theme-shadow);
+}
+
+.style-number {
+    font-size: 11px;
+    color: var(--theme-color);
+    font-weight: 700;
+}
+
+.style-name {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.style-description {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.arrow {
+    font-size: 19px;
+    color: var(--theme-color);
+    transition: 0.3s;
+}
+
+.style-button:hover .arrow {
+    transform: translate(3px, -3px);
+}
+
+.techno {
+    --theme-color: #55a6ff;
+    --theme-background: rgba(85,166,255,0.08);
+    --theme-shadow: rgba(85,166,255,0.1);
+}
+
+.vintage {
+    --theme-color: #c9a46c;
+    --theme-background: rgba(201,164,108,0.08);
+    --theme-shadow: rgba(201,164,108,0.1);
+}
+
+.summer {
+    --theme-color: #f5bc47;
+    --theme-background: rgba(245,188,71,0.08);
+    --theme-shadow: rgba(245,188,71,0.1);
+}
+
+.winter {
+    --theme-color: #8bd5ef;
+    --theme-background: rgba(139,213,239,0.08);
+    --theme-shadow: rgba(139,213,239,0.1);
+}
+
+.autumn {
+    --theme-color: #d88a4d;
+    --theme-background: rgba(216,138,77,0.08);
+    --theme-shadow: rgba(216,138,77,0.1);
+}
+
+footer {
+    position: relative;
+    z-index: 1;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: #64748b;
+    font-size: 10px;
+    letter-spacing: 1px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+@media (max-width: 550px) {
+
+    .selector-container {
+        padding: 55px 20px;
+    }
+
+    .style-button {
+        grid-template-columns: 25px 1fr 20px;
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .style-description {
+        display: none;
+    }
+
+    .style-name {
+        font-size: 15px;
+    }
+
+    footer {
+        font-size: 9px;
+    }
+}

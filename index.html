@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio | Bogdans Gerasimenko</title>
+
+    <link rel="stylesheet" href="selector.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-decoration"></div>
+
+    <main class="selector-container">
+
+        <div class="intro">
+            <span class="eyebrow">WELCOME TO MY PERSONAL WEBSITE</span>
+
+            <h1>My <span>Portfolio.</span></h1>
+
+            <h2>Bogdans Gerasimenko</h2>
+
+            <p>
+                An IT student, aspiring developer and creative mind.
+                Exploring technology, knowledge and new possibilities.
+            </p>
+
+            <div class="location">
+                RIGA, LATVIA · INTERNATIONAL BACCALAUREATE STUDENT
+            </div>
+        </div>
+
+        <div class="style-selector">
+
+            <h3>In style of:</h3>
+
+            <div class="style-buttons">
+
+                <a href="portfolio.html?style=techno"
+                   class="style-button techno">
+                    <span class="style-number">01</span>
+                    <span class="style-name">TECHNO</span>
+                    <span class="style-description">Modern · Digital · Minimal</span>
+                    <span class="arrow">↗</span>
+                </a>
+
+                <a href="portfolio.html?style=vintage"
+                   class="style-button vintage">
+                    <span class="style-number">02</span>
+                    <span class="style-name">VINTAGE</span>
+                    <span class="style-description">Classic · Elegant · Timeless</span>
+                    <span class="arrow">↗</span>
+                </a>
+
+                <a href="portfolio.html?style=summer"
+                   class="style-button summer">
+                    <span class="style-number">03</span>
+                    <span class="style-name">SUMMER</span>
+                    <span class="style-description">Bright · Warm · Energetic</span>
+                    <span class="arrow">↗</span>
+                </a>
+
+                <a href="portfolio.html?style=winter"
+                   class="style-button winter">
+                    <span class="style-number">04</span>
+                    <span class="style-name">WINTER</span>
+                    <span class="style-description">Cold · Clean · Atmospheric</span>
+                    <span class="arrow">↗</span>
+                </a>
+
+                <a href="portfolio.html?style=autumn"
+                   class="style-button autumn">
+                    <span class="style-number">05</span>
+                    <span class="style-name">AUTUMN</span>
+                    <span class="style-description">Earthy · Warm · Nostalgic</span>
+                    <span class="arrow">↗</span>
+                </a>
+
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <span>BOGDANS GERASIMENKO</span>
+        <span>© <span id="year"></span></span>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>

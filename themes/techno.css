@@ -1,0 +1,16 @@
+body {
+    background-color: #090d16;
+    color: #edf2fa;
+}
+
+.section-heading h2 span,
+.logo span {
+    color: #55a6ff;
+}
+
+.skill-card,
+.project-card,
+.recognition-card,
+.interest-card {
+    border-radius: 8px;
+}

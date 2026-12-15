@@ -1,0 +1,72 @@
+:root {
+    --background: #fff5df;
+    --surface: #fffaf0;
+    --surface-light: #f8e5c1;
+    --accent: #e68a35;
+    --accent-light: #268da7;
+    --text: #40352a;
+    --muted: #82715c;
+    --border: rgba(120,88,45,0.15);
+}
+
+body {
+    background: #fff5df;
+    color: #40352a;
+}
+
+.header {
+    background: rgba(255,245,223,0.95);
+}
+
+.alternate {
+    background: #f7e8cb;
+}
+
+.hero {
+    background:
+        radial-gradient(ellipse at 80% 30%, rgba(255,178,75,0.2), transparent 55%);
+}
+
+.hero h1 span,
+.section-heading h2 span {
+    color: #e68a35;
+}
+
+.button.primary {
+    background: #e68a35;
+    color: white;
+}
+
+.secondary {
+    border-color: #d7b987;
+    color: #40352a;
+}
+
+.skill-card,
+.project-card,
+.recognition-card,
+.interest-card,
+.travel-section,
+.github-banner {
+    background: #fffaf0;
+    border: 1px solid #ead8b8;
+    border-radius: 12px;
+}
+
+.tags span {
+    background: #dceef0;
+    color: #267c91;
+}
+
+.project-type,
+.section-number {
+    color: #d47a27;
+}
+
+.image-frame {
+    border-color: #e68a35;
+}
+
+footer {
+    background: #f7e8cb;
+}

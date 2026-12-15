@@ -1,16 +1,150 @@
+
+/* =====================================
+   TECHNO.CSS — CYBER / TECH STYLE
+===================================== */
+
 body {
-    background-color: #090d16;
-    color: #edf2fa;
+    background: #080d18;
+    color: #e8f1ff;
+    font-family: "Courier New", monospace;
 }
 
-.section-heading h2 span,
-.logo span {
-    color: #55a6ff;
+.site-shell {
+    --page-width: 1250px;
 }
 
-.skill-card,
-.project-card,
-.recognition-card,
-.interest-card {
-    border-radius: 8px;
+.site-header {
+    border-bottom: 1px solid #1b3858;
+}
+
+.logo {
+    color: #00d9ff;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.nav-links a {
+    color: #9db4d0;
+}
+
+.nav-links a:hover {
+    color: #00d9ff;
+}
+
+.hero {
+    position: relative;
+    border-bottom: 1px solid #1b3858;
+}
+
+.hero::before {
+    content: "SYSTEM ONLINE // 001";
+    position: absolute;
+    top: 24px;
+    right: 0;
+    color: #00d9ff;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: -3px;
+}
+
+.hero h1 span {
+    color: #00d9ff;
+}
+
+.hero-description {
+    color: #9db4d0;
+}
+
+.hero-tag {
+    color: #00d9ff;
+    border: 1px solid #00d9ff;
+    background: #0c1c2b;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero-aside {
+    background:
+        linear-gradient(135deg, transparent 48%, #00d9ff 49%, transparent 50%),
+        linear-gradient(45deg, transparent 48%, #173c60 49%, transparent 50%),
+        #0c1727;
+    border: 1px solid #00a9d0;
+    clip-path: polygon(0 0, 88% 0, 100% 14%, 100% 100%, 12% 100%, 0 86%);
+}
+
+.button-link {
+    background: #00d9ff;
+    color: #07101b;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    clip-path: polygon(0 0, 92% 0, 100% 25%, 100% 100%, 8% 100%, 0 75%);
+}
+
+.button-link:hover {
+    background: #fff;
+    transform: translateY(-3px);
+}
+
+.section-heading {
+    border-left: 4px solid #00d9ff;
+    padding-left: 18px;
+}
+
+.section-heading h2 {
+    color: #00d9ff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.section-heading p,
+.content-card p {
+    color: #a7bad1;
+}
+
+.content-card,
+.timeline-item {
+    background: #0d1929;
+    border: 1px solid #1c4264;
+    position: relative;
+    clip-path: polygon(0 0, 96% 0, 100% 12%, 100% 100%, 4% 100%, 0 88%);
+}
+
+.content-card h3 {
+    color: #00d9ff;
+    text-transform: uppercase;
+}
+
+.tag {
+    color: #00d9ff;
+    background: #102b40;
+    border: 1px solid #17617c;
+}
+
+.project-card {
+    border-top: 2px solid #00d9ff;
+}
+
+.project-card .project-link {
+    color: #00d9ff;
+}
+
+.gallery-item {
+    border: 1px solid #17617c;
+    filter: saturate(0.7);
+}
+
+.contact-section {
+    background: #0d1929;
+    border: 1px solid #1c4264;
+}
+
+.site-footer {
+    color: #6685a5;
+    border-top: 1px solid #1b3858;
 }
